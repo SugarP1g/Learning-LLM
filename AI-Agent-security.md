@@ -11,6 +11,9 @@
 
 ## 防护技术
 
+- [Agentic AI基础设施实践经验系列（五）：Agent应用系统中的身份认证与授权管理](https://aws.amazon.com/cn/blogs/china/agentic-ai-infrastructure-practice-series-5/)
+- [Agentic AI基础设施实践经验系列（八）：Agent应用的隐私和安全](https://aws.amazon.com/cn/blogs/china/privacy-and-security-of-agent-applications/)
+
 ### 行为检测
 
 - [USENIX Security 2026｜上海创智学院×复旦大学给智能体装上轨迹「安全规则审计员」：让Agent的行动可审计、可解释](https://mp.weixin.qq.com/s/_twtM5_az_KwIjT7DsmLMw)
@@ -36,9 +39,9 @@
 ### Jev模型
 
 - [这是一篇把"Jev模型"讲明白的科普级解读！](https://mp.weixin.qq.com/s/ynHlQijihuEZ3cqkQtXvrA)
-
 - [从发现 33 个 0day 漏洞，看安全攻防的下半场](https://security.tencent.com/index.php/blog/msg/222?from_tab=security)
 
 ### 工具
 
 - [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard): OpenClaw 安全扫描、代理扫描、技能扫描、MCP 扫描、AI 基础设施扫描和 LLM 越狱评估
+- [agentic_security](https://github.com/msoedov/agentic_security?tab=readme-ov-file)
